@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-11-29T01:21:04.312Z",
+ "updatedAt": "2026-11-29T13:27:43.550Z",
  "sources": [
   "https://www.bankygate.com",
   "https://valugroup.com",
@@ -7,6 +7,11 @@
   "https://contact.eg"
  ],
  "stores": [
+  {
+   "slug": "vodafone",
+   "name": "Vodafone (فودافون)",
+   "site": "https://web.vodafone.com.eg"
+  },
   {
    "slug": "carina",
    "name": "Carina",
@@ -21,11 +26,6 @@
    "slug": "dubai-phone",
    "name": "Dubai Phone (دبي فون)",
    "site": "https://www.dubaiphone.net"
-  },
-  {
-   "slug": "vodafone",
-   "name": "Vodafone (فودافون)",
-   "site": "https://web.vodafone.com.eg"
   },
   {
    "slug": "miami-center",
@@ -207,6 +207,27 @@
   }
  ],
  "offers": [
+  {
+   "id": "203275",
+   "store": "vodafone",
+   "storeName": "Vodafone (فودافون)",
+   "storeSite": "https://web.vodafone.com.eg",
+   "provider": "souhoola",
+   "title": "سهوله تتيح عروض تقسيط وخصومات مع vodafone",
+   "discount": 80,
+   "discountUpTo": false,
+   "maxMonths": null,
+   "downPayment": null,
+   "adminFees": null,
+   "zeroInterest": false,
+   "from": "2026-11-29",
+   "to": null,
+   "endKnown": false,
+   "published": "2026-11-29",
+   "source": "https://www.bankygate.com/203275",
+   "status": "active",
+   "endEstimated": true
+  },
   {
    "id": "203253",
    "store": "carina",
@@ -2504,6 +2525,8 @@
   "203239": 1,
   "203243": 1,
   "203252": 1,
-  "203253": 1
+  "203253": 1,
+  "203275": 1,
+  "203300": 1
  }
 }
