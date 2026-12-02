@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-01T22:44:23.122Z",
+ "updatedAt": "2026-12-02T21:39:29.865Z",
  "sources": [
   "https://www.bankygate.com",
   "https://valugroup.com",
@@ -7,6 +7,11 @@
   "https://contact.eg"
  ],
  "stores": [
+  {
+   "slug": "dream2000",
+   "name": "Dream 2000 (دريم 2000)",
+   "site": "https://dream2000.com"
+  },
   {
    "slug": "vodafone",
    "name": "Vodafone (فودافون)",
@@ -16,11 +21,6 @@
    "slug": "carina",
    "name": "Carina",
    "site": "https://carina.eg/"
-  },
-  {
-   "slug": "dream2000",
-   "name": "Dream 2000 (دريم 2000)",
-   "site": "https://dream2000.com"
   },
   {
    "slug": "dubai-phone",
@@ -207,6 +207,27 @@
   }
  ],
  "offers": [
+  {
+   "id": "203490",
+   "store": "dream2000",
+   "storeName": "Dream 2000 (دريم 2000)",
+   "storeSite": "https://dream2000.com",
+   "provider": "forsa",
+   "title": "فرصة تتيح تقسيط مشتريات Dream 2000 بدون فوائد",
+   "discount": null,
+   "discountUpTo": false,
+   "maxMonths": 24,
+   "downPayment": "بدون مقدم",
+   "adminFees": null,
+   "zeroInterest": true,
+   "from": "2026-12-01",
+   "to": "2026-12-30",
+   "endKnown": true,
+   "published": "2026-12-02",
+   "source": "https://www.bankygate.com/203490",
+   "status": "active",
+   "endEstimated": false
+  },
   {
    "id": "203275",
    "store": "vodafone",
@@ -2529,6 +2550,7 @@
   "203275": 1,
   "203300": 1,
   "203418": 1,
-  "203451": 1
+  "203451": 1,
+  "203490": 1
  }
 }
