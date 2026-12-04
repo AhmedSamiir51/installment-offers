@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-02T21:39:29.865Z",
+ "updatedAt": "2026-12-04T01:09:45.321Z",
  "sources": [
   "https://www.bankygate.com",
   "https://valugroup.com",
@@ -7,6 +7,11 @@
   "https://contact.eg"
  ],
  "stores": [
+  {
+   "slug": "miami-center",
+   "name": "Miami Center (ميامي سنتر)",
+   "site": "https://miamicenters.com"
+  },
   {
    "slug": "dream2000",
    "name": "Dream 2000 (دريم 2000)",
@@ -26,11 +31,6 @@
    "slug": "dubai-phone",
    "name": "Dubai Phone (دبي فون)",
    "site": "https://www.dubaiphone.net"
-  },
-  {
-   "slug": "miami-center",
-   "name": "Miami Center (ميامي سنتر)",
-   "site": "https://miamicenters.com"
   },
   {
    "slug": "2b",
@@ -208,6 +208,27 @@
  ],
  "offers": [
   {
+   "id": "203543",
+   "store": "miami-center",
+   "storeName": "Miami Center (ميامي سنتر)",
+   "storeSite": "https://miamicenters.com",
+   "provider": "forsa",
+   "title": "فرصة مع Miami Center .. خصم 60% وتقسيط حتى 36 شهرًا",
+   "discount": 60,
+   "discountUpTo": true,
+   "maxMonths": 36,
+   "downPayment": "بدون مقدم",
+   "adminFees": null,
+   "zeroInterest": false,
+   "from": "2026-12-04",
+   "to": "2026-12-04",
+   "endKnown": true,
+   "published": "2026-12-03",
+   "source": "https://www.bankygate.com/203543",
+   "status": "active",
+   "endEstimated": false
+  },
+  {
    "id": "203490",
    "store": "dream2000",
    "storeName": "Dream 2000 (دريم 2000)",
@@ -246,7 +267,7 @@
    "endKnown": false,
    "published": "2026-11-29",
    "source": "https://www.bankygate.com/203275",
-   "status": "active",
+   "status": "ended",
    "endEstimated": true
   },
   {
@@ -2551,6 +2572,8 @@
   "203300": 1,
   "203418": 1,
   "203451": 1,
-  "203490": 1
+  "203490": 1,
+  "203528": 1,
+  "203543": 1
  }
 }
