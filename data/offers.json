@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-13T08:39:36.025Z",
+ "updatedAt": "2026-12-14T03:49:27.170Z",
  "sources": [
   "https://www.bankygate.com",
   "https://valugroup.com",
@@ -7,6 +7,11 @@
   "https://contact.eg"
  ],
  "stores": [
+  {
+   "slug": "btech",
+   "name": "B.TECH (بي تك)",
+   "site": "https://btech.com"
+  },
   {
    "slug": "2b",
    "name": "2B (تو بي)",
@@ -46,11 +51,6 @@
    "slug": "gb-tires",
    "name": "GB Tires",
    "site": "https://www.gb-auto.com/en/tires/"
-  },
-  {
-   "slug": "btech",
-   "name": "B.TECH (بي تك)",
-   "site": "https://btech.com"
   },
   {
    "slug": "ehab-center",
@@ -212,6 +212,27 @@
   }
  ],
  "offers": [
+  {
+   "id": "203984",
+   "store": "btech",
+   "storeName": "B.TECH (بي تك)",
+   "storeSite": "https://btech.com",
+   "provider": "forsa",
+   "title": "فرصة تتيح تقسيط مشتريات B.TECH حتى 36 شهرًا ",
+   "discount": null,
+   "discountUpTo": false,
+   "maxMonths": 36,
+   "downPayment": "بدون مقدم",
+   "adminFees": "بدون مصاريف إدارية",
+   "zeroInterest": false,
+   "from": "2026-12-13",
+   "to": null,
+   "endKnown": false,
+   "published": "2026-12-13",
+   "source": "https://www.bankygate.com/203984",
+   "status": "active",
+   "endEstimated": true
+  },
   {
    "id": "203912",
    "store": "2b",
@@ -2651,6 +2672,8 @@
   "203912": 1,
   "203923": 1,
   "203932": 1,
-  "203944": 1
+  "203944": 1,
+  "203956": 1,
+  "203984": 1
  }
 }
