@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-16T09:13:32.417Z",
+ "updatedAt": "2026-12-16T21:08:22.755Z",
  "sources": [
   "https://www.bankygate.com",
   "https://valugroup.com",
@@ -7,6 +7,11 @@
   "https://contact.eg"
  ],
  "stores": [
+  {
+   "slug": "dream2000",
+   "name": "Dream 2000 (دريم 2000)",
+   "site": "https://dream2000.com"
+  },
   {
    "slug": "btech",
    "name": "B.TECH (بي تك)",
@@ -16,11 +21,6 @@
    "slug": "2b",
    "name": "2B (تو بي)",
    "site": "https://2b.com.eg"
-  },
-  {
-   "slug": "dream2000",
-   "name": "Dream 2000 (دريم 2000)",
-   "site": "https://dream2000.com"
   },
   {
    "slug": "retro-furniture",
@@ -212,6 +212,27 @@
   }
  ],
  "offers": [
+  {
+   "id": "204155",
+   "store": "dream2000",
+   "storeName": "Dream 2000 (دريم 2000)",
+   "storeSite": "https://dream2000.com",
+   "provider": "forsa",
+   "title": "فرصة تتيح تقسيط مشتريات Dream 2000 حتى 36 شهرًا",
+   "discount": null,
+   "discountUpTo": false,
+   "maxMonths": 36,
+   "downPayment": "بدون مقدم",
+   "adminFees": "بدون مصاريف إدارية",
+   "zeroInterest": false,
+   "from": "2026-12-16",
+   "to": null,
+   "endKnown": false,
+   "published": "2026-12-16",
+   "source": "https://www.bankygate.com/204155",
+   "status": "active",
+   "endEstimated": true
+  },
   {
    "id": "203984",
    "store": "btech",
@@ -2676,6 +2697,7 @@
   "203956": 1,
   "203984": 1,
   "204004": 1,
-  "204032": 1
+  "204032": 1,
+  "204155": 1
  }
 }
