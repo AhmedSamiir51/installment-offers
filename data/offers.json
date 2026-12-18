@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-18T05:29:27.742Z",
+ "updatedAt": "2026-12-18T15:03:40.182Z",
  "sources": [
   "https://www.bankygate.com",
   "https://valugroup.com",
@@ -7,6 +7,11 @@
   "https://contact.eg"
  ],
  "stores": [
+  {
+   "slug": "dubai-phone",
+   "name": "Dubai Phone (دبي فون)",
+   "site": "https://www.dubaiphone.net"
+  },
   {
    "slug": "dream2000",
    "name": "Dream 2000 (دريم 2000)",
@@ -41,11 +46,6 @@
    "slug": "carina",
    "name": "Carina",
    "site": "https://carina.eg/"
-  },
-  {
-   "slug": "dubai-phone",
-   "name": "Dubai Phone (دبي فون)",
-   "site": "https://www.dubaiphone.net"
   },
   {
    "slug": "gb-tires",
@@ -212,6 +212,27 @@
   }
  ],
  "offers": [
+  {
+   "id": "204240",
+   "store": "dubai-phone",
+   "storeName": "Dubai Phone (دبي فون)",
+   "storeSite": "https://www.dubaiphone.net",
+   "provider": "forsa",
+   "title": "فرصة تتيح تقسيط المشتريات بخصم 70% وبدون مقدم ",
+   "discount": 70,
+   "discountUpTo": false,
+   "maxMonths": 36,
+   "downPayment": "بدون مقدم",
+   "adminFees": null,
+   "zeroInterest": false,
+   "from": "2026-12-18",
+   "to": null,
+   "endKnown": false,
+   "published": "2026-12-18",
+   "source": "https://www.bankygate.com/204240",
+   "status": "active",
+   "endEstimated": true
+  },
   {
    "id": "204155",
    "store": "dream2000",
@@ -2700,6 +2721,7 @@
   "204032": 1,
   "204155": 1,
   "204174": 1,
-  "204213": 1
+  "204213": 1,
+  "204240": 1
  }
 }
