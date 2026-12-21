@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-21T05:47:29.860Z",
+ "updatedAt": "2026-12-21T17:57:14.357Z",
  "sources": [
   "https://www.bankygate.com",
   "https://valugroup.com",
@@ -7,6 +7,11 @@
   "https://contact.eg"
  ],
  "stores": [
+  {
+   "slug": "soadx",
+   "name": "Soadx",
+   "site": null
+  },
   {
    "slug": "dubai-phone",
    "name": "Dubai Phone (دبي فون)",
@@ -212,6 +217,27 @@
   }
  ],
  "offers": [
+  {
+   "id": "204350",
+   "store": "soadx",
+   "storeName": "Soadx",
+   "storeSite": null,
+   "provider": "forsa",
+   "title": "فرصة تتيح شراء الأجهزة من Soadx بخصم 70%",
+   "discount": 70,
+   "discountUpTo": false,
+   "maxMonths": 48,
+   "downPayment": null,
+   "adminFees": null,
+   "zeroInterest": false,
+   "from": "2026-12-21",
+   "to": null,
+   "endKnown": false,
+   "published": "2026-12-21",
+   "source": "https://www.bankygate.com/204350",
+   "status": "active",
+   "endEstimated": true
+  },
   {
    "id": "204240",
    "store": "dubai-phone",
@@ -2725,6 +2751,8 @@
   "204240": 1,
   "204248": 1,
   "204256": 1,
-  "204273": 1
+  "204273": 1,
+  "204334": 1,
+  "204350": 1
  }
 }
