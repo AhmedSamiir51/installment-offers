@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-22T02:11:28.258Z",
+ "updatedAt": "2026-12-22T11:41:23.822Z",
  "sources": [
   "https://www.bankygate.com",
   "https://valugroup.com",
@@ -7,6 +7,11 @@
   "https://contact.eg"
  ],
  "stores": [
+  {
+   "slug": "jumia",
+   "name": "Jumia (جوميا)",
+   "site": "https://www.jumia.com.eg"
+  },
   {
    "slug": "soadx",
    "name": "Soadx",
@@ -71,11 +76,6 @@
    "slug": "raya",
    "name": "Raya Shop (راية)",
    "site": "https://rayashop.com"
-  },
-  {
-   "slug": "jumia",
-   "name": "Jumia (جوميا)",
-   "site": "https://www.jumia.com.eg"
   },
   {
    "slug": "enarat",
@@ -217,6 +217,27 @@
   }
  ],
  "offers": [
+  {
+   "id": "204374",
+   "store": "jumia",
+   "storeName": "Jumia (جوميا)",
+   "storeSite": "https://www.jumia.com.eg",
+   "provider": "forsa",
+   "title": "فرصة تتيح تقسيط المشترياتك من Jumia ",
+   "discount": null,
+   "discountUpTo": false,
+   "maxMonths": 36,
+   "downPayment": "بدون مقدم",
+   "adminFees": "بدون مصاريف إدارية",
+   "zeroInterest": false,
+   "from": "2026-12-22",
+   "to": null,
+   "endKnown": false,
+   "published": "2026-12-22",
+   "source": "https://www.bankygate.com/204374",
+   "status": "active",
+   "endEstimated": true
+  },
   {
    "id": "204350",
    "store": "soadx",
@@ -2753,6 +2774,7 @@
   "204256": 1,
   "204273": 1,
   "204334": 1,
-  "204350": 1
+  "204350": 1,
+  "204374": 1
  }
 }
