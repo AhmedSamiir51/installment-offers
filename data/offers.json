@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-24T11:34:43.511Z",
+ "updatedAt": "2026-12-24T18:49:48.364Z",
  "sources": [
   "https://www.bankygate.com",
   "https://valugroup.com",
@@ -7,6 +7,11 @@
   "https://contact.eg"
  ],
  "stores": [
+  {
+   "slug": "2b",
+   "name": "2B (تو بي)",
+   "site": "https://2b.com.eg"
+  },
   {
    "slug": "jumia",
    "name": "Jumia (جوميا)",
@@ -31,11 +36,6 @@
    "slug": "btech",
    "name": "B.TECH (بي تك)",
    "site": "https://btech.com"
-  },
-  {
-   "slug": "2b",
-   "name": "2B (تو بي)",
-   "site": "https://2b.com.eg"
   },
   {
    "slug": "retro-furniture",
@@ -217,6 +217,27 @@
   }
  ],
  "offers": [
+  {
+   "id": "204517",
+   "store": "2b",
+   "storeName": "2B (تو بي)",
+   "storeSite": "https://2b.com.eg",
+   "provider": "forsa",
+   "title": "فرصة تتيح تقسيط مشتريات 2B بفائدة شهرية 2% حتى 36 شهر",
+   "discount": null,
+   "discountUpTo": false,
+   "maxMonths": 36,
+   "downPayment": "بدون مقدم",
+   "adminFees": "بدون مصاريف إدارية",
+   "zeroInterest": false,
+   "from": "2026-12-24",
+   "to": null,
+   "endKnown": false,
+   "published": "2026-12-24",
+   "source": "https://www.bankygate.com/204517",
+   "status": "active",
+   "endEstimated": true
+  },
   {
    "id": "204374",
    "store": "jumia",
@@ -2776,6 +2797,8 @@
   "204334": 1,
   "204350": 1,
   "204374": 1,
-  "204489": 1
+  "204489": 1,
+  "204492": 1,
+  "204517": 1
  }
 }
