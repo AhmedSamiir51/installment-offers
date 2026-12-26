@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-26T05:59:51.460Z",
+ "updatedAt": "2026-12-26T14:56:13.214Z",
  "sources": [
   "https://www.bankygate.com",
   "https://valugroup.com",
@@ -7,6 +7,11 @@
   "https://contact.eg"
  ],
  "stores": [
+  {
+   "slug": "hub-furniture",
+   "name": "Hub Furniture",
+   "site": null
+  },
   {
    "slug": "2b",
    "name": "2B (تو بي)",
@@ -217,6 +222,27 @@
   }
  ],
  "offers": [
+  {
+   "id": "204547",
+   "store": "hub-furniture",
+   "storeName": "Hub Furniture",
+   "storeSite": null,
+   "provider": "forsa",
+   "title": "فرصة تتيح تقسيط مشتريات Hub Furniture بدون فوائد",
+   "discount": null,
+   "discountUpTo": false,
+   "maxMonths": 12,
+   "downPayment": "بدون مقدم",
+   "adminFees": "بدون مصاريف إدارية",
+   "zeroInterest": true,
+   "from": "2026-12-26",
+   "to": null,
+   "endKnown": false,
+   "published": "2026-12-26",
+   "source": "https://www.bankygate.com/204547",
+   "status": "active",
+   "endEstimated": true
+  },
   {
    "id": "204517",
    "store": "2b",
@@ -2799,6 +2825,8 @@
   "204374": 1,
   "204489": 1,
   "204492": 1,
-  "204517": 1
+  "204517": 1,
+  "204547": 1,
+  "204550": 1
  }
 }
