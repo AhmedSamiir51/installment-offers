@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-28T06:46:16.510Z",
+ "updatedAt": "2026-12-28T19:08:33.565Z",
  "sources": [
   "https://www.bankygate.com",
   "https://valugroup.com",
@@ -7,6 +7,11 @@
   "https://contact.eg"
  ],
  "stores": [
+  {
+   "slug": "vodafone",
+   "name": "Vodafone (فودافون)",
+   "site": "https://web.vodafone.com.eg"
+  },
   {
    "slug": "hub-furniture",
    "name": "Hub Furniture",
@@ -51,11 +56,6 @@
    "slug": "miami-center",
    "name": "Miami Center (ميامي سنتر)",
    "site": "https://miamicenters.com"
-  },
-  {
-   "slug": "vodafone",
-   "name": "Vodafone (فودافون)",
-   "site": "https://web.vodafone.com.eg"
   },
   {
    "slug": "carina",
@@ -222,6 +222,27 @@
   }
  ],
  "offers": [
+  {
+   "id": "204616",
+   "store": "vodafone",
+   "storeName": "Vodafone (فودافون)",
+   "storeSite": "https://web.vodafone.com.eg",
+   "provider": "forsa",
+   "title": "فرصة تتيح تقسيط مشتريات Vodafone بفائدة شهرية 2%",
+   "discount": null,
+   "discountUpTo": false,
+   "maxMonths": 36,
+   "downPayment": "بدون مقدم",
+   "adminFees": "بدون مصاريف إدارية",
+   "zeroInterest": false,
+   "from": "2026-12-28",
+   "to": null,
+   "endKnown": false,
+   "published": "2026-12-28",
+   "source": "https://www.bankygate.com/204616",
+   "status": "active",
+   "endEstimated": true
+  },
   {
    "id": "204547",
    "store": "hub-furniture",
@@ -2827,6 +2848,8 @@
   "204492": 1,
   "204517": 1,
   "204547": 1,
-  "204550": 1
+  "204550": 1,
+  "204616": 1,
+  "204626": 1
  }
 }
