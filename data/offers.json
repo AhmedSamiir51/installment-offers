@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-31T16:28:31.191Z",
+ "updatedAt": "2027-01-01T01:25:56.681Z",
  "sources": [
   "https://www.bankygate.com",
   "https://valugroup.com",
@@ -240,7 +240,7 @@
    "endKnown": false,
    "published": "2026-12-28",
    "source": "https://www.bankygate.com/204616",
-   "status": "active",
+   "status": "ended",
    "endEstimated": true
   },
   {
